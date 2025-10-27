@@ -1,0 +1,17 @@
+.submit-button {
+    background-color: hsl(245, 76%, 71%);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    border-radius: 24px;
+    border: none;
+    color: white;
+    padding: 12px 16px;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #544ACB;
+}
